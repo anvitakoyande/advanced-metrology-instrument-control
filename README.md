@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 ### **README — Keithley 2635 Project**
 
 
