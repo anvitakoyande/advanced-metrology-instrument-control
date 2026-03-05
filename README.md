@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ### **README — Keithley 2635 Project**
 
 
@@ -89,3 +90,7 @@ TU Dortmund Universität
 
 
 
+=======
+# advanced-metrology-instrument-control
+Software interface for automating precision measurements using a Keithley 2635 instrument.
+>>>>>>> 5a3c553940f914e8e6cad1add32d9e0532a1d7ac
