@@ -1,0 +1,68 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\anvit\\Desktop\\Anvita Koyande_Keithley 2635B_Project Submission\\UserInterface1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{31B8EAF4-CF86-4A9B-955B-82EA3018D74F}|UserInterface1.csproj|C:\\Users\\anvit\\Desktop\\Anvita Koyande_Keithley 2635B_Project Submission\\UserInterface1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{31B8EAF4-CF86-4A9B-955B-82EA3018D74F}|UserInterface1.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31B8EAF4-CF86-4A9B-955B-82EA3018D74F}|UserInterface1.csproj|c:\\users\\anvit\\desktop\\anvita koyande_keithley 2635b_project submission\\userinterface1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31B8EAF4-CF86-4A9B-955B-82EA3018D74F}|UserInterface1.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\anvit\\source\\repos\\FinalCode\\ProgramAuto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\anvit\\Desktop\\Anvita Koyande_Keithley 2635B_Project Submission\\UserInterface1\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\anvit\\Desktop\\Anvita Koyande_Keithley 2635B_Project Submission\\UserInterface1\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAADwv3sAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T12:13:29.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\anvit\\Desktop\\Anvita Koyande_Keithley 2635B_Project Submission\\UserInterface1\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\anvit\\Desktop\\Anvita Koyande_Keithley 2635B_Project Submission\\UserInterface1\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T12:13:07.779Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProgramAuto.cs",
+              "DocumentMoniker": "C:\\Users\\anvit\\source\\repos\\FinalCode\\ProgramAuto.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\FinalCode\\ProgramAuto.cs",
+              "ToolTip": "C:\\Users\\anvit\\source\\repos\\FinalCode\\ProgramAuto.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\FinalCode\\ProgramAuto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAPECAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T10:26:34.386Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<OutputType>WinExe</OutputType>
+		<TargetFramework>net8.0-windows</TargetFramework>
+		<UseWindowsForms>true</UseWindowsForms>
+	</PropertyGroup>
+	<ItemGroup>
+	  <Compile Include="..\FinalCode\ProgramAuto.cs" Link="ProgramAuto.cs" />
+	</ItemGroup>
+	<ItemGroup>
+	  <PackageReference Include="ScottPlot" Version="4.1.66" />
+	</ItemGroup>
+	<ItemGroup>
+	  <Folder Include="bin\Debug\net8.0-windows\" />
+	</ItemGroup>
+</Project>

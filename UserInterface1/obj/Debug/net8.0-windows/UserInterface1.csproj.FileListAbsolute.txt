@@ -1,0 +1,38 @@
+C:\Users\anvit\source\repos\UserInterface1\obj\Debug\net8.0-windows\SMU_UI.Form1.resources
+C:\Users\anvit\source\repos\UserInterface1\obj\Debug\net8.0-windows\UserInterface1.csproj.GenerateResource.cache
+C:\Users\anvit\source\repos\UserInterface1\obj\Debug\net8.0-windows\UserInterface1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\anvit\source\repos\UserInterface1\obj\Debug\net8.0-windows\UserInterface1.AssemblyInfoInputs.cache
+C:\Users\anvit\source\repos\UserInterface1\obj\Debug\net8.0-windows\UserInterface1.AssemblyInfo.cs
+C:\Users\anvit\source\repos\UserInterface1\obj\Debug\net8.0-windows\UserInterface1.csproj.CoreCompileInputs.cache
+C:\Users\anvit\source\repos\UserInterface1\obj\Debug\net8.0-windows\UserInterface1.csproj.AssemblyReference.cache
+C:\Users\anvit\source\repos\UserInterface1\bin\Debug\net8.0-windows\UserInterface1.exe
+C:\Users\anvit\source\repos\UserInterface1\bin\Debug\net8.0-windows\UserInterface1.deps.json
+C:\Users\anvit\source\repos\UserInterface1\bin\Debug\net8.0-windows\UserInterface1.runtimeconfig.json
+C:\Users\anvit\source\repos\UserInterface1\bin\Debug\net8.0-windows\UserInterface1.dll
+C:\Users\anvit\source\repos\UserInterface1\bin\Debug\net8.0-windows\UserInterface1.pdb
+C:\Users\anvit\source\repos\UserInterface1\bin\Debug\net8.0-windows\ScottPlot.dll
+C:\Users\anvit\source\repos\UserInterface1\obj\Debug\net8.0-windows\UserInte.30AEED5E.Up2Date
+C:\Users\anvit\source\repos\UserInterface1\obj\Debug\net8.0-windows\UserInterface1.dll
+C:\Users\anvit\source\repos\UserInterface1\obj\Debug\net8.0-windows\refint\UserInterface1.dll
+C:\Users\anvit\source\repos\UserInterface1\obj\Debug\net8.0-windows\UserInterface1.pdb
+C:\Users\anvit\source\repos\UserInterface1\obj\Debug\net8.0-windows\UserInterface1.genruntimeconfig.cache
+C:\Users\anvit\source\repos\UserInterface1\obj\Debug\net8.0-windows\ref\UserInterface1.dll
+C:\Users\anvit\Desktop\Anvita Koyande_Keithley 2635B_Project Submission\UserInterface1\bin\Debug\net8.0-windows\UserInterface1.exe
+C:\Users\anvit\Desktop\Anvita Koyande_Keithley 2635B_Project Submission\UserInterface1\bin\Debug\net8.0-windows\UserInterface1.deps.json
+C:\Users\anvit\Desktop\Anvita Koyande_Keithley 2635B_Project Submission\UserInterface1\bin\Debug\net8.0-windows\UserInterface1.runtimeconfig.json
+C:\Users\anvit\Desktop\Anvita Koyande_Keithley 2635B_Project Submission\UserInterface1\bin\Debug\net8.0-windows\UserInterface1.dll
+C:\Users\anvit\Desktop\Anvita Koyande_Keithley 2635B_Project Submission\UserInterface1\bin\Debug\net8.0-windows\UserInterface1.pdb
+C:\Users\anvit\Desktop\Anvita Koyande_Keithley 2635B_Project Submission\UserInterface1\bin\Debug\net8.0-windows\ScottPlot.dll
+C:\Users\anvit\Desktop\Anvita Koyande_Keithley 2635B_Project Submission\UserInterface1\obj\Debug\net8.0-windows\UserInterface1.csproj.AssemblyReference.cache
+C:\Users\anvit\Desktop\Anvita Koyande_Keithley 2635B_Project Submission\UserInterface1\obj\Debug\net8.0-windows\SMU_UI.Form1.resources
+C:\Users\anvit\Desktop\Anvita Koyande_Keithley 2635B_Project Submission\UserInterface1\obj\Debug\net8.0-windows\UserInterface1.csproj.GenerateResource.cache
+C:\Users\anvit\Desktop\Anvita Koyande_Keithley 2635B_Project Submission\UserInterface1\obj\Debug\net8.0-windows\UserInterface1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\anvit\Desktop\Anvita Koyande_Keithley 2635B_Project Submission\UserInterface1\obj\Debug\net8.0-windows\UserInterface1.AssemblyInfoInputs.cache
+C:\Users\anvit\Desktop\Anvita Koyande_Keithley 2635B_Project Submission\UserInterface1\obj\Debug\net8.0-windows\UserInterface1.AssemblyInfo.cs
+C:\Users\anvit\Desktop\Anvita Koyande_Keithley 2635B_Project Submission\UserInterface1\obj\Debug\net8.0-windows\UserInterface1.csproj.CoreCompileInputs.cache
+C:\Users\anvit\Desktop\Anvita Koyande_Keithley 2635B_Project Submission\UserInterface1\obj\Debug\net8.0-windows\UserInte.30AEED5E.Up2Date
+C:\Users\anvit\Desktop\Anvita Koyande_Keithley 2635B_Project Submission\UserInterface1\obj\Debug\net8.0-windows\UserInterface1.dll
+C:\Users\anvit\Desktop\Anvita Koyande_Keithley 2635B_Project Submission\UserInterface1\obj\Debug\net8.0-windows\refint\UserInterface1.dll
+C:\Users\anvit\Desktop\Anvita Koyande_Keithley 2635B_Project Submission\UserInterface1\obj\Debug\net8.0-windows\UserInterface1.pdb
+C:\Users\anvit\Desktop\Anvita Koyande_Keithley 2635B_Project Submission\UserInterface1\obj\Debug\net8.0-windows\UserInterface1.genruntimeconfig.cache
+C:\Users\anvit\Desktop\Anvita Koyande_Keithley 2635B_Project Submission\UserInterface1\obj\Debug\net8.0-windows\ref\UserInterface1.dll

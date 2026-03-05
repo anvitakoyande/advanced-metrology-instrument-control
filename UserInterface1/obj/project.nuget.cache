@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "bDxLzaT+nus=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\anvit\\Desktop\\Anvita Koyande_Keithley 2635B_Project Submission\\UserInterface1\\UserInterface1.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\anvit\\.nuget\\packages\\microsoft.netcore.platforms\\3.1.4\\microsoft.netcore.platforms.3.1.4.nupkg.sha512",
+    "C:\\Users\\anvit\\.nuget\\packages\\microsoft.win32.systemevents\\4.7.0\\microsoft.win32.systemevents.4.7.0.nupkg.sha512",
+    "C:\\Users\\anvit\\.nuget\\packages\\scottplot\\4.1.66\\scottplot.4.1.66.nupkg.sha512",
+    "C:\\Users\\anvit\\.nuget\\packages\\system.drawing.common\\4.7.2\\system.drawing.common.4.7.2.nupkg.sha512",
+    "C:\\Users\\anvit\\.nuget\\packages\\system.numerics.vectors\\4.5.0\\system.numerics.vectors.4.5.0.nupkg.sha512"
+  ],
+  "logs": []
+}
